@@ -7,10 +7,10 @@
 <clipPath id="bar"><rect x="30" y="78" width="530" height="10" rx="5"/></clipPath>
 <rect x="30" y="78" width="530" height="10" rx="5" fill="#004067"/>
 <g clip-path="url(#bar)">
-<rect x="30.00" y="78" width="381.45" height="10" fill="#f34b7d"/>
-<rect x="410.95" y="78" width="54.00" height="10" fill="#f1e05a"/>
-<rect x="464.45" y="78" width="45.30" height="10" fill="#3572A5"/>
-<rect x="509.24" y="78" width="29.63" height="10" fill="#178600"/>
+<rect x="30.00" y="78" width="381.43" height="10" fill="#f34b7d"/>
+<rect x="410.93" y="78" width="54.00" height="10" fill="#f1e05a"/>
+<rect x="464.43" y="78" width="45.31" height="10" fill="#3572A5"/>
+<rect x="509.25" y="78" width="29.63" height="10" fill="#178600"/>
 <rect x="538.38" y="78" width="12.81" height="10" fill="#555555"/>
 <rect x="550.69" y="78" width="9.81" height="10" fill="#b07219"/>
 </g>
