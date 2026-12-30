@@ -135,51 +135,6 @@ Everything here is built in-house, from the C++ engines and desktop apps to the 
 
 <br>
 
-<img src="images/brand/h-robots.svg" alt="Robotics" width="100%">
-
-<br>
-
-<p align="center"><b>DREAM Robotics</b>: a fleet of robots with names, voices and personalities, driven by local AI.</p>
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-  <a href="https://github.com/CursedPrograms/DREAM"><img src="images/featured/dream.jpg" alt="DREAM" width="100%"></a>
-  <h4>DREAM</h4>
-  <p>An offline AI companion with an inner life: voice, memory, moods and a face.</p>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://github.com/CursedPrograms/KIDA-Robot-v01"><img src="images/featured/kida-robot-v01.jpg" alt="KIDA-01" width="100%"></a>
-  <h4>KIDA-01</h4>
-  <p>A Raspberry Pi 5 tank with a Hailo AI accelerator, night vision and a local LLM.</p>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://github.com/CursedPrograms/WHIP-Robot-v00"><img src="images/featured/whip-robot-v00.jpg" alt="WHIP" width="100%"></a>
-  <h4>WHIP</h4>
-  <p>An 18-servo ESP32 hexapod with gaits, tilt safety and a gamepad.</p>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-  <a href="https://github.com/CursedPrograms/NORA-Robot-v00"><img src="images/featured/nora-robot-v00.jpg" alt="NORA" width="100%"></a>
-  <h4>NORA</h4>
-  <p>A mecanum-wheeled ESP32 robot and the fleet's WiFi hub.</p>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://github.com/CursedPrograms/TINA"><img src="images/featured/tina.jpg" alt="TINA" width="100%"></a>
-  <h4>TINA</h4>
-  <p>The fleet's engineer: a local LLM agent that reads, writes and checks the robots' code.</p>
-</td>
-<td width="33%" align="center" valign="top">
-  <a href="https://github.com/CursedPrograms/RIFT"><img src="images/featured/rift.jpg" alt="RIFT" width="100%"></a>
-  <h4>RIFT</h4>
-  <p>The fleet hub: robot registry, discovery and a live dashboard.</p>
-</td>
-</tr>
-</table>
-
-<br>
-
 <img src="images/brand/h-atelier.svg" alt="Creative tools" width="100%">
 
 <br>
