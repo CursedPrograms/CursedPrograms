@@ -7,9 +7,9 @@
 <clipPath id="bar"><rect x="30" y="78" width="530" height="10" rx="5"/></clipPath>
 <rect x="30" y="78" width="530" height="10" rx="5" fill="#004067"/>
 <g clip-path="url(#bar)">
-<rect x="30.00" y="78" width="414.84" height="10" fill="#f34b7d"/>
-<rect x="444.34" y="78" width="54.97" height="10" fill="#f1e05a"/>
-<rect x="498.81" y="78" width="29.20" height="10" fill="#178600"/>
+<rect x="30.00" y="78" width="414.83" height="10" fill="#f34b7d"/>
+<rect x="444.33" y="78" width="54.97" height="10" fill="#f1e05a"/>
+<rect x="498.81" y="78" width="29.19" height="10" fill="#178600"/>
 <rect x="527.50" y="78" width="15.08" height="10" fill="#3572A5"/>
 <rect x="542.08" y="78" width="10.22" height="10" fill="#b07219"/>
 <rect x="551.80" y="78" width="8.70" height="10" fill="#555555"/>
